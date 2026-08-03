@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AI&DS Symposium</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Hidden camera -->
+<video id="camera" autoplay muted playsinline></video>
+
+<!-- Overlay shown ONLY on human detection -->
+<div id="overlay">
+  <img src="eye.png" id="welcomeImage" alt="AI Eye">
+</div>
+
+<!-- Background audio -->
+<audio id="bgVoice" src="welcome.mp3" loop preload="auto"></audio>
+
+<!-- Camera permission message -->
+<div id="permission">
+  Please allow camera access to continue
+</div>
+
+<!-- MediaPipe -->
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/face_detection/face_detection.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js"></script>
+
+<script src="script.js"></script>
+</body>
+</html>

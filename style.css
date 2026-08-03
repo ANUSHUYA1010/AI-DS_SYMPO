@@ -1,0 +1,46 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: black;
+  overflow: hidden;
+}
+
+/* Camera is hidden */
+video {
+  display: none;
+}
+
+/* Overlay hidden by default */
+#overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: black;
+}
+
+/* Full screen eye */
+#welcomeImage {
+  width: 100vw;
+  height: 100vh;
+  object-fit: cover;
+  animation: blink 1.5s infinite;
+}
+
+/* Blinking effect */
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.7; }
+}
+
+/* Camera permission message */
+#permission {
+  color: white;
+  font-size: 2rem;
+  text-align: center;
+  margin-top: 40vh;
+  font-family: Arial, sans-serif;
+}
